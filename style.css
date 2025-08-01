@@ -1,0 +1,48 @@
+.main{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+#blue{
+    height: 50px;
+    background-color: blue;
+    width: 15%;
+    height: 100px;
+    border: 5px;
+    border-style: solid;
+    border-color: black;
+    margin: 5px;
+}
+#red{
+    height: 50px;
+    background-color: red;
+    width: 15%;
+    height: 100px;
+    border: 5px;
+    border-style: solid;
+    border-color: black;
+    margin: 5px;
+    
+}
+#yellow{
+    height: 50px;
+    background-color:yellow;
+    width: 15%;
+    height: 100px;
+    border: 5px;
+    border-style: solid;
+    border-color: black;
+    margin: 5px;
+}
+#wheat{
+    height: 50px;
+    background-color: wheat;
+    width: 15%;
+    height: 100px;
+    border: 5px;
+    border-style: solid;
+    border-color: black;
+    margin: 5px;
+} 
+
